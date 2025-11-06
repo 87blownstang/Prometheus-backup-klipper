@@ -1,0 +1,58 @@
+
+[fila]
+enable                         = 1
+
+
+[target]
+extruder                       = 280
+heaterbed                      = 60
+hot                            = 65
+
+
+[babystep]
+value                          = 0.000
+adxl_offset                    = 0.15
+
+
+[oobe]
+enable                         = 0
+
+
+[mks_ethernet]
+enable                         = 0
+
+
+[app_connection]
+method                         = 1
+
+
+[app_server]
+name                           = aws
+
+
+[device_code]
+value                          = 5c18n0cz
+
+
+[device_state]
+state                          = standby_0.00
+
+
+[app]
+token                          = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuaWNrX25hbWUiOiIgSm9zaCBSb3NzIiwidXNlcl9pZCI6IjI4MDgxNzMxODIxMTA5MjQ4MCIsImlhdCI6MTc1NDM0NDcxNywiZXhwIjoxNzU0OTQ5NTE3fQ.yWcYSNssrqUH1AL7kBAA_mGiQTYJrjw3ZEwi1ZgPs5w
+username                       = Josh Ross
+avatar                         = 
+
+
+[total]
+time                           = 20627
+
+
+[led]
+enable                         = 1
+
+
+[mks_file_picture_refresh]
+enable                         = 0
+
+
