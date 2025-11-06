@@ -1,0 +1,5 @@
+NEXT                         LEFT        LAST PASSED UNIT                 ACTIVATES
+Sun 2025-11-09 02:00:00 UTC  2 days left n/a  n/a    klipper-backup.timer klipper-backup.service
+
+[0;1;39m1 timers listed.[0m
+Pass --all to see loaded but inactive timers, too.
